@@ -163,7 +163,7 @@ export default defineConfig({
       }]
     }, {
       // Forked Tower: Blood
-      label: 'Forked Tower: Magic (Extreme)',
+      label: 'FT: Magic (Extreme)',
       collapsed: false,
       items: [{
         label: 'Overview',
